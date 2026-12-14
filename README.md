@@ -1,27 +1,41 @@
+
 # College Athlete Planner
 
-## Project Description
-College Athlete Planner is an application designed to help college student-athletes manage their academic and athletic responsibilities in one place.
+## Project Overview
+College Athlete Planner is a web application designed to help college student-athletes organize their academic and athletic responsibilities.
 
-The application helps athletes organize classes, assignments, practices, workouts, and personal responsibilities.
+## Features
+- Assignment and deadline tracking
+- Workout tracking
+- Daily schedule management
+- Persistent data storage using localStorage
+- Progress dashboard
+- Add and delete activities
 
-## Main Features
-1. **Calendar:** Organize classes and football practices.
-2. **Task Manager:** Track assignments and deadlines.
-3. **Workout Tracker:** Record training activities.
-4. **Dashboard:** Display upcoming responsibilities.
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Docker
+- Nginx
+- GitHub Actions
+- Git and GitHub
 
-## Technology Stack
+## Installation
+1. Clone the repository.
+2. Open the project folder.
+3. Open index.html using a local development server.
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Node.js and Express
-- **Database:** SQLite
-- **Containerization:** Docker
-- **CI/CD:** GitHub Actions
-- **Deployment:** Google Cloud
+## Testing
+GitHub Actions checks JavaScript syntax whenever changes are pushed to main or submitted through a pull request.
 
-## AI Integration
-GitHub Copilot and ChatGPT will assist with development, debugging, and improving code. AI may also help users organize schedules and prioritize upcoming responsibilities.
+## Data Storage
+The application uses browser localStorage to save assignments, workouts, and schedule activities.
 
-## Project Goal
-The goal of College Athlete Planner is to make it easier for college student-athletes to balance academics, athletics, and personal responsibilities.
+## Future Improvements
+- More dashboard statistics
+- Improved calendar functionality
+- Additional athlete productivity tools
+
+## Developer
+Cameron Newborn
