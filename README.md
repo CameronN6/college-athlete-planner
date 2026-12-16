@@ -39,3 +39,19 @@ The application uses browser localStorage to save assignments, workouts, and sch
 
 ## Developer
 Cameron Newborn
+## Deployment
+
+Google Cloud deployment could not be completed because my account did not have permission to enable the required Cloud Run Admin API. With instructor approval, I used Docker as an alternative way to run and demonstrate the application.
+
+The application was built into a Docker image using the provided Dockerfile and served locally through Nginx.
+
+To run the application:
+
+```bash
+docker build -t college-athlete-planner .
+docker run -d -p 8080:80 --name college-athlete-planner college-athlete-planner
+```
+
+Open `http://localhost:8080` in a browser to access the application.
+
+Screenshots of the application running and the Docker container are included as deployment evidence.
